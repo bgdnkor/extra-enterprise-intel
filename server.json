@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgdnkor/extra-enterprise-intel",
+  "title": "Extra Enterprise Intel \u2014 Live KYB LEI, TPRM, OSS Due Diligence & Sanctions",
+  "description": "Live KYB LEI, vendor trust TPRM, OSS due diligence, SARIF audit, Wikidata, BIN risk & sanctions.",
+  "version": "1.1.0",
+  "websiteUrl": "https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://extra-enterprise-intel.extra-toolforge-4fba.workers.dev/mcp"
+    }
+  ]
+}
